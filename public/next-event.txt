@@ -1,12 +1,13 @@
 # Date:
-December 3, 2026
+January 7, 2027
 # Title
-🛠️ Spec-Driven Development in Action | 🚀 Live AI Project Demos
+PHP Meetup, Workshop or talk.....
 # Description
-👋 Welcome.....
-🎤 At this meetup, we’ll hear from two experienced speakers, each sharing a project they built themselves.
-💻 They’ll take us through how they built it and what they learned along the...
+👋 Welcome to our monthly Software Development Meetup!
+We meet .... knowledge, exchanging ideas, and getting to know other developers in a relaxed, friendly atmosphere.
+💡 Topics we care about
+🔐...
 # Location
 Youwe Groningen
 # Link
-https://www.meetup.com/groningenphp/events/317355011/
+https://www.meetup.com/groningenphp/events/317688081/
