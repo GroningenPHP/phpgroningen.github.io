@@ -1,10 +1,12 @@
 # Date:
 January 7, 2027
 # Title
-✨ A Fresh Start in 2027: AI & Automation with n8n
+✨ A Fresh Start in 2027 AI & Automation with n8n
 # Description
-Kick off the new year at our first meetup of 2027! 🎉
-We dive into n8n, the workflow automation platform: building AI agents, connecting APIs and automating everyday tasks, with real-world use cases. Whether you're a student, a seasoned developer or just curious about AI and automation — join us for talks, drinks and a relaxed evening with the community.
+👋 Welcome to our monthly Software Development Meetup!
+We meet .... knowledge, exchanging ideas, and getting to know other developers in a relaxed, friendly atmosphere.
+💡 Topics we care about
+🔐...
 # Location
 Youwe Groningen
 # Link
